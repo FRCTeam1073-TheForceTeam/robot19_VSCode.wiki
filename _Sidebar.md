@@ -1,3 +1,3 @@
 # Testing
-> _*Subentry 1*_
-> _Subentry 2_
+## Entry 1
+## Entry 2
